@@ -1,14 +1,16 @@
-import React from "react";
+
 import { Link } from "react-router-dom";
+import "./Header.css";
 
 function Header() {
   return (
-    <header>
-      <h2 className="logo">CAR WORLD</h2>
+    <header className="header">
+      <h2 className="logo">STARBUG<span>.</span></h2>
 
       <nav>
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
+        <Link to="/services">Services</Link>
         <Link to="/contact">Contact</Link>
       </nav>
     </header>

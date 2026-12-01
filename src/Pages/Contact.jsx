@@ -1,27 +1,29 @@
-import React from "react";
+
+import "./Contact.css";
+
 function Contact() {
   return (
     <div className="contact">
-      <h1>Contact Us</h1>
+      <h1>Contact Starbug</h1>
 
       <form>
         <input
           type="text"
-          placeholder="Enter Your Name"
+          placeholder="Your Name"
           required
         />
 
         <input
           type="email"
-          placeholder="Enter Your Email"
+          placeholder="Your Email"
           required
         />
 
         <textarea
-          placeholder="Enter Your Message"
+          placeholder="Your Message"
           rows="5"
           required
-        ></textarea>
+        />
 
         <button type="submit">Send Message</button>
       </form>

@@ -1,27 +1,28 @@
-import React from "react";    
+
+import "./About.css";
+
 function About() {
   return (
     <div className="about">
-      <h1>About Us</h1>
+      <h1>About Starbug</h1>
 
       <p>
-        Welcome to Car World. We are passionate about
-        cars and providing the best car experience.
+        Starbug is a modern platform focused on creativity,
+        technology and innovation.
       </p>
 
       <p>
-        Our website helps customers explore different
-        types of cars, including luxury cars, sports
-        cars and modern vehicles.
+        Our mission is to create amazing digital experiences
+        through modern ideas and technology.
       </p>
 
-      <h2>Why Choose Us?</h2>
+      <h2>Why Choose Starbug?</h2>
 
       <ul>
-        <li>Best Quality Cars</li>
-        <li>Affordable Prices</li>
-        <li>Customer Support</li>
-        <li>Latest Car Models</li>
+        <li>Modern Technology</li>
+        <li>Creative Solutions</li>
+        <li>Professional Design</li>
+        <li>Customer Satisfaction</li>
       </ul>
     </div>
   );

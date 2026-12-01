@@ -1,0 +1,17 @@
+
+.about {
+  padding: 60px 7%;
+  text-align: center;
+}
+
+.about p {
+  margin: 20px auto;
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+.about ul {
+  display: inline-block;
+  text-align: left;
+  line-height: 2;
+}

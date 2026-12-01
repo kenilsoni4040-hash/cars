@@ -1,7 +1,10 @@
+
 function Footer() {
   return (
-    <footer>
-      <p>© 2026 Car World. All Rights Reserved.</p>
+    <footer className="footer">
+      <h3>STARBUG.</h3>
+      <p>Creating the future with technology.</p>
+      <p>© 2026 Starbug. All Rights Reserved.</p>
     </footer>
   );
 }
