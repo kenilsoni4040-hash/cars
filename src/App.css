@@ -1,38 +1,183 @@
-.App {
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Header */
+
+header {
+  background: #111;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: orange;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 17px;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+/* Home */
+
+.hero {
+  background: linear-gradient(#0008, #0008),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1400")
+    center/cover;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+button {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #e07800;
+}
+
+/* Car Cards */
+
+.cars {
+  padding: 50px 8%;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.cars h2 {
+  margin-bottom: 30px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.car-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.car-card {
+  background: white;
+  width: 300px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #0002;
+}
+
+.car-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.car-card h3 {
+  margin: 15px 0 10px;
+}
+
+/* About */
+
+.about {
+  background: white;
+  padding: 70px 10%;
+  min-height: 65vh;
+}
+
+.about h1,
+.about h2 {
+  margin-bottom: 20px;
+}
+
+.about p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about ul {
+  margin-left: 25px;
+  line-height: 2;
+}
+
+/* Contact */
+
+.contact {
+  background: white;
+  padding: 60px 20px;
+  min-height: 65vh;
+  text-align: center;
+}
+
+.contact form {
+  max-width: 450px;
+  margin: 30px auto;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* Footer */
+
+footer {
+  background: #111;
   color: white;
+  text-align: center;
+  padding: 22px;
 }
 
-.App-link {
-  color: #61dafb;
-}
+/* Responsive */
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
   }
-  to {
-    transform: rotate(360deg);
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
   }
 }
